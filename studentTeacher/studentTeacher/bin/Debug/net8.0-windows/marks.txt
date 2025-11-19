@@ -1,0 +1,6 @@
+Petya|23213441|Math|6
+Azra|23621745|Biology|6
+Azra|23621745|Biology|5
+Petya|23213441|Physics|6
+Ivan|23453432|Physics|3
+Niki|2341564|Physics|4

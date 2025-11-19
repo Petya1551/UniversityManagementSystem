@@ -1,0 +1,7 @@
+Teodora|bogTeda@abv.bg||08754156658|125463265|Teacher
+Petya|petya@abv.bg|23213441|0884597856|0|Student
+Azra|azitu@mail.bg|23621745|0889726712|0|Student
+Elica|elitu@mail.bg|23621748|0889726756|0|Student
+Darinka|dari@abv.bg||0884597842|22154974|Teacher
+Ivan|vankata@abv.bg|23453432|088459761|0|Student
+Niki|nikituu@abv.bg|2341564|0887545685|0|Student
